@@ -37,7 +37,7 @@
               ];
             };
 
-            vendorHash = "sha256-weEYdm3qHDVX6xr+0Phtn5zd+oSwB0mCHI28xRyMiak=";
+            vendorHash = "sha256-EgBJxDfFqrgb18lZf723RC9/U6gBzyAcJcdm6K/o9ro=";
             subPackages = [ "cmd/zotero-local" ];
 
             env.CGO_ENABLED = 0;
