@@ -20,8 +20,8 @@ Connector endpoints.
 - Go minimum language version (`go`) and exact development compiler
   (`toolchain`) are pinned in `go.mod` and enforced via `GOTOOLCHAIN=go1.27.4`.
 - Repository hooks are defined in `.pre-commit-config.yaml` and run through
-  `prek` (`>= 0.4.14`). Activate hooks per clone with `prek install`.
-- In `.github/workflows/ci.yml`, `prek-version: "0.4.x"` is a workflow action
+  `prek` (`>= 0.5.6`). Activate hooks per clone with `prek install`.
+- In `.github/workflows/ci.yml`, `prek-version: "0.6.x"` is a workflow action
   input and is not updated automatically by Dependabot; bump it manually when
   raising `minimum_prek_version`.
 
